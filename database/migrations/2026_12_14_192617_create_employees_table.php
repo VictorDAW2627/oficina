@@ -14,7 +14,6 @@ return new class extends Migration
             $table->string('emp_lastname', 100);
             $table->date('emp_birth_date');
             $table->date('emp_hire_date');
-            $table->float('salary')->nullable();
             $table->timestamps();
         });
     }
