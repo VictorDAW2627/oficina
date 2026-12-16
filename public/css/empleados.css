@@ -1,0 +1,175 @@
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #263238;
+}
+
+/* Título */
+.titulo {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Contenedor de la tabla */
+.tabla-contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* Tabla */
+.tabla-empleados {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Cabecera */
+.tabla-empleados thead {
+    background-color: #f8fafc;
+}
+
+.tabla-empleados th {
+    padding: 18px 22px;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Celdas */
+.tabla-empleados td {
+    padding: 18px 22px;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f1f5f9;
+    white-space: nowrap;
+}
+
+/* Última fila */
+.tabla-empleados tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Efecto al pasar el ratón */
+.tabla-empleados tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Nombre del empleado */
+.tabla-empleados .nombre {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* Salario */
+.tabla-empleados .salario {
+    font-weight: 600;
+    color: #15803d;
+}
+
+/* Sin empleados */
+.sin-empleados {
+    text-align: center;
+    color: #94a3b8;
+    padding: 35px !important;
+}
+
+/* Paginación */
+.paginacion {
+    max-width: 1100px;
+    margin: 22px auto 0;
+}
+
+/* Contenedor de enlaces de Laravel */
+.paginacion nav div:first-child {
+    display: none;
+}
+
+.paginacion nav div:last-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Información de resultados */
+.paginacion p {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Enlaces de paginación */
+.paginacion a,
+.paginacion span[aria-current="page"] span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+}
+
+.paginacion a:hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* Página actual */
+.paginacion span[aria-current="page"] span {
+    color: #ffffff;
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+/* Enlaces deshabilitados */
+.paginacion span[aria-disabled="true"] span {
+    color: #cbd5e1;
+    background-color: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    .titulo {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .tabla-empleados th,
+    .tabla-empleados td {
+        padding: 14px 16px;
+    }
+
+    .paginacion nav div:last-child {
+        justify-content: center;
+    }
+}
